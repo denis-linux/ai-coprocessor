@@ -1,14 +1,100 @@
 # AI Coprocessor
 
+[English](#english) | [Русский](#русский)
+
+## English
+
+**An intelligent coprocessor for large language models.**
+
+A research project developing a heterogeneous collection of specialized intelligent tools that run on ordinary CPUs and offload work from large neural networks. Not a replacement for an LLM, but an assistant that understands instructions, answers simple questions, searches information, filters large text collections, uses tools and learns from verified experience.
+
+### Objective
+
+Minimize computation per correctly completed task. Delegate complex reasoning to a large LLM and repetitive operations to specialized algorithms. Target platform: Linux, x86-64, AVX2, older Xeon CPUs, CPU-only, with independent tasks potentially distributed across home PCs.
+
+### Initial concept (research 001)
+
+| Component | Candidate |
+|---|---|
+| Language core | RWKV |
+| Alternatives | Mamba, Hymba, small Transformer |
+| Search | BM25 / SPLADE |
+| Filtering | LLMLingua-2 |
+| Action selection | Vowpal Wabbit / contextual bandits |
+| Memory | External index and skill library |
+| Tools | MCP |
+| Complex tasks | Large LLM |
+
+Learning is divided into memory updates, online router learning and separate periodic language-core fine-tuning. Updating all weights after every request is unnecessary.
+
+### Current concept (research 002)
+
+We do not select a single best architecture. The large LLM acts as a manager; specialized models and algorithms are executors with independent MCP interfaces.
+
+| Role | Candidates |
+|---|---|
+| Predictor and pattern analyst | N-gram, PPM, CTW |
+| Archiver | PAQ |
+| Recognizer | Weightless NN |
+| Observer and forecaster | Reservoir Computing, NGRC |
+| Simulator | FNO |
+| Event and stream analyst | LSTM, Mamba |
+| Assistant | RWKV |
+| Executor | Hymba |
+| Expert | Transformer |
+| Search, filtering, routing | BM25, SPLADE, LLMLingua-2, Vowpal Wabbit |
+| Memory and exact operations | SQLite, Python, C, Bash |
+
+Roles are hypotheses, not proven optima. RWKV is no longer a mandatory central language core.
+
+### Research catalog
+
+| No. | Research | Description | Status |
+|---|---|---|---|
+| 001 | [CPU-efficient adaptive AI coprocessor](research/001-cpu-efficient-adaptive-ai-coprocessor.en.md) | From weather forecasting and statistical language models to RWKV, Mamba, Hymba, search, filtering, routing and continual learning. Comparative tables, scientific sources, hypotheses and architecture selection. | Analytical review |
+| 002 | [Assigning roles to AI architectures](research/002-heterogeneous-ai-tool-roles.en.md) | Specialized executors, tool interfaces, 10 GB log analysis scenario and heterogeneous architecture. | Engineering hypothesis |
+| 003 | [Continual development and plasticity](research/003-continual-plasticity.en.md) | CBP, Replay, O-LoRA, Nested Learning, CatBoost, 100/1,000/10,000-cycle tests. | Review and plan |
+| 004 | [Adaptive CPU/GPU allocation](research/004-adaptive-cpu-scheduling.en.md) | Xeon/RTX 3050 observations, threads, memory and parallel executors. | Observations and hypotheses |
+| 005 | [Model catalog and benchmark](research/005-model-catalog-and-benchmark.en.md) | 13 architectures, ready-made weights and engines, test automation. | Plan |
+| 006 | [AI computational optimization methodology](research/006-computational-optimization-methodology.en.md) | Full Forecaster experience: RAM-only, I/O, profiling, 11 mistakes and 18 optimization steps. | Observations and methodology |
+
+### Topics covered in research 001
+
+- Dynamical-system forecasting: LIM, Reservoir Computing, NGRC, ConvLSTM, FNO, FourCastNet.
+- Inexpensive token prediction: N-gram, PPM, CTW, PAQ, Weightless NN, ESN.
+- Generative architectures: LSTM, RWKV, Mamba, Hymba, Transformer, FNet (encoder).
+- Large corpus processing: BEIR, BM25, SPLADE, LLMLingua-2.
+- Delegation and learning: RouteLLM, Vowpal Wabbit, Voyager, ExpeL, SkillCraft (candidate for verification), LoRA, QLoRA, MeZO.
+
+### Three optimization directions
+
+1. Select a specialized executor for each task.
+2. Adaptively allocate computational resources among executors.
+3. Continually acquire skills while retaining plasticity and previous knowledge.
+
+### Methodology
+
+When developing engines, apply [methodology 006](research/006-computational-optimization-methodology.en.md): first eliminate unnecessary work, copying and writes, then tune device selection, thread count and vectorization. Measure stages separately and verify correctness.
+
+Start with the end goal → find existing research → formulate a hypothesis → seek supporting and contradictory evidence → select a solution → only then experiment. Record published results, our predictions and original measurements separately.
+
+### Status
+
+December 14, 2026 — the initial concept from research 001 was revised: research 002 proposes heterogeneous executors instead of a single language core. Research 003–005 covers plasticity, CPU/GPU observations and automated benchmark planning. No controlled coprocessor tests yet; the related user experiment is documented separately. AVX2 advantage and scientific novelty require verification.
+
+---
+
+## Русский
+
 **Интеллектуальный сопроцессор для больших языковых моделей.**
 
 Исследовательский проект по созданию гетерогенного набора специализированных интеллектуальных инструментов, которые работают на обычном CPU и разгружают большую нейросеть. Не замена LLM, а помощник: понимает инструкции, отвечает на простые вопросы, ищет информацию, фильтрует большие массивы текста, использует инструменты и учится на проверенном опыте.
 
-## Цель
+### Цель
 
 Минимизировать вычисления на одну корректно выполненную задачу. Сложные рассуждения делегировать большой LLM, повторяющиеся операции — специализированным алгоритмам. Целевая платформа: Linux, x86-64, AVX2, старые Xeon, CPU-only, возможность распределения независимых задач между домашними ПК.
 
-## Первоначальная концепция (исследование 001)
+### Первоначальная концепция (исследование 001)
 
 | Компонент | Кандидат |
 |---|---|
@@ -23,7 +109,7 @@
 
 Обучение разделено на обновление памяти, потоковое обучение маршрутизатора и отдельное периодическое дообучение языкового ядра. Не требуется изменять все веса после каждого запроса.
 
-## Текущая концепция (исследование 002)
+### Текущая концепция (исследование 002)
 
 Не выбираем единственную лучшую архитектуру. Большая LLM выступает руководителем, а специализированные модели и алгоритмы — исполнителями с независимыми интерфейсами MCP.
 
@@ -43,7 +129,7 @@
 
 Роли — гипотезы, а не доказанные оптимумы. Языковое ядро RWKV больше не является обязательным центром системы.
 
-## Каталог исследований
+### Каталог исследований
 
 | № | Исследование | Описание | Статус |
 |---|---|---|---|
@@ -54,7 +140,7 @@
 | 005 | [Каталог моделей и тестовый стенд](research/005-model-catalog-and-benchmark.md) | 13 архитектур, готовые веса и движки, автоматизация тестов. | План |
 | 006 | [Методология оптимизации вычислений ИИ](research/006-computational-optimization-methodology.md) | Полный практический опыт Forecaster: RAM-only, I/O, профилирование, 11 ошибок и 18 шагов оптимизации. | Наблюдения и методология |
 
-### Направления, рассмотренные в исследовании 001
+#### Направления, рассмотренные в исследовании 001
 
 - Прогнозирование динамических систем: LIM, Reservoir Computing, NGRC, ConvLSTM, FNO, FourCastNet.
 - Дешёвое прогнозирование токенов: N-gram, PPM, CTW, PAQ, Weightless NN, ESN.
@@ -62,18 +148,18 @@
 - Обработка больших корпусов: BEIR, BM25, SPLADE, LLMLingua-2.
 - Делегирование и обучение: RouteLLM, Vowpal Wabbit, Voyager, ExpeL, SkillCraft (кандидат для проверки), LoRA, QLoRA, MeZO.
 
-## Три направления оптимизации
+### Три направления оптимизации
 
 1. Выбор специализированного исполнителя для каждой задачи.
 2. Адаптивное распределение вычислительных ресурсов между исполнителями.
 3. Непрерывное приобретение навыков с сохранением пластичности и старых знаний.
 
-## Методология
+### Методология
 
 При разработке движков применять [методологию 006](research/006-computational-optimization-methodology.md): сначала исключать ненужную работу, копирование и запись, затем подбирать устройство, потоки и векторизацию. Измерять этапы отдельно и проверять корректность.
 
 Начинаем с конечной цели → ищем существующие исследования → формулируем гипотезу → ищем подтверждения и опровержения → выбираем решение → только затем проводим эксперимент. Отдельно фиксируем результаты авторов, наши прогнозы и собственные измерения.
 
-## Статус
+### Статус
 
 14 декабря 2026 г. — первоначальная концепция исследования 001 пересмотрена: исследование 002 предлагает набор разнородных исполнителей вместо единственного языкового ядра. Добавлены исследования 003–005: пластичность, наблюдения по CPU/GPU и план автоматического стенда. Собственных контролируемых тестов сопроцессора пока нет; смежный эксперимент пользователя задокументирован отдельно. Преимущество на AVX2 и научная новизна всей системы требуют проверки.
