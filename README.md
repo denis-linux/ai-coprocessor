@@ -57,6 +57,7 @@ Roles are hypotheses, not proven optima. RWKV is no longer a mandatory central l
 | 004 | [Adaptive CPU/GPU allocation](research/004-adaptive-cpu-scheduling.en.md) | Xeon/RTX 3050 observations, threads, memory and parallel executors. | Observations and hypotheses |
 | 005 | [Model catalog and benchmark](research/005-model-catalog-and-benchmark.en.md) | 13 architectures, ready-made weights and engines, test automation. | Plan |
 | 006 | [AI computational optimization methodology](research/006-computational-optimization-methodology.en.md) | Full Forecaster experience: RAM-only, I/O, profiling, 11 mistakes and 18 optimization steps. | Observations and methodology |
+| 007 | [Experience-driven AI](research/007-experience-driven-ai.en.md) | Learning from own and others' errors; ExpeL, Agent-R, Sentry, XferAgent, AgentHER. | Review and plan |
 
 ### Topics covered in research 001
 
@@ -139,6 +140,7 @@ December 14, 2026 — the initial concept from research 001 was revised: researc
 | 004 | [Адаптивное распределение CPU/GPU](research/004-adaptive-cpu-scheduling.md) | Наблюдения Xeon/RTX 3050, потоки, память, параллельные исполнители. | Наблюдения и гипотезы |
 | 005 | [Каталог моделей и тестовый стенд](research/005-model-catalog-and-benchmark.md) | 13 архитектур, готовые веса и движки, автоматизация тестов. | План |
 | 006 | [Методология оптимизации вычислений ИИ](research/006-computational-optimization-methodology.md) | Полный практический опыт Forecaster: RAM-only, I/O, профилирование, 11 ошибок и 18 шагов оптимизации. | Наблюдения и методология |
+| 007 | [ИИ на основе опыта](research/007-experience-driven-ai.md) | Обучение на своих и чужих ошибках; ExpeL, Agent-R, Sentry, XferAgent, AgentHER. | Обзор и план |
 
 #### Направления, рассмотренные в исследовании 001
 
