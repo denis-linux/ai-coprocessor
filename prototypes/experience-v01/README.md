@@ -1,0 +1,2 @@
+# Experience learning v0.1
+Run `bash run.sh --threads 4`. Synthetic protocol benchmark, frozen Qwen weights, oracle feedback and synthetic imported lessons. Tests retrieval and application, not autonomous discovery or weight learning. Inspired by ExpeL, not its original implementation. CPU requested via num_gpu=0. Offline self-test checks verifier only. Results JSON and JSONL under results/. Requires Linux, Python 3, curl, internet for installation/download. No generated commands executed.
