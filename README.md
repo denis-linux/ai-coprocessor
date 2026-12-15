@@ -59,6 +59,7 @@ Roles are hypotheses, not proven optima. RWKV is no longer a mandatory central l
 | 006 | [AI computational optimization methodology](research/006-computational-optimization-methodology.en.md) | Full Forecaster experience: RAM-only, I/O, profiling, 11 mistakes and 18 optimization steps. | Observations and methodology |
 | 007 | [Experience-driven AI](research/007-experience-driven-ai.en.md) | Learning from own and others' errors; ExpeL, Agent-R, Sentry, XferAgent, AgentHER. | Review and plan |
 | 008 | [TTT-MLP practical applications](research/008-ttt-mlp-practical-applications.en.md) | CPU measurements, adaptive stream prediction, limitations and validation plan. | Local observations and hypotheses |
+| 009 | [Reasoning–Generation Decoupling](research/009-reasoning-generation-decoupling.en.md) | Delegate verbalization of completed reasoning to a small model. | Engineering hypothesis |
 
 ### Topics covered in research 001
 
@@ -143,6 +144,7 @@ December 14, 2026 — the initial concept from research 001 was revised: researc
 | 006 | [Методология оптимизации вычислений ИИ](research/006-computational-optimization-methodology.md) | Полный практический опыт Forecaster: RAM-only, I/O, профилирование, 11 ошибок и 18 шагов оптимизации. | Наблюдения и методология |
 | 007 | [ИИ на основе опыта](research/007-experience-driven-ai.md) | Обучение на своих и чужих ошибках; ExpeL, Agent-R, Sentry, XferAgent, AgentHER. | Обзор и план |
 | 008 | [Практическое применение TTT-MLP](research/008-ttt-mlp-practical-applications.md) | Замеры CPU, адаптивное прогнозирование потоков, ограничения и план проверки. | Наблюдения и гипотезы |
+| 009 | [Разделение рассуждения и генерации](research/009-reasoning-generation-decoupling.md) | Делегирование формулировки готового решения малой модели. | Инженерная гипотеза |
 
 #### Направления, рассмотренные в исследовании 001
 
