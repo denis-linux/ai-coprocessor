@@ -178,3 +178,6 @@ December 14, 2026 — the initial concept from research 001 was revised: researc
 
 ## HSI/1 — semantic coprocessor research candidate
 [Canonical architecture](https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md). Compare CPU dictionary lookup, typed semantic handles, frequency/Markov next-concept prediction and small-model selection before large LLM generation. Preserve original definitions, slots, version checks and fallback. Measure actual end-to-end tokens, quality, latency, RAM and energy. Proposed, not implemented.
+
+## IFA/SLA — offloading and timely decisions
+[Canonical architecture](https://github.com/denis-linux/AGI/blob/main/INTELLIGENCE-FIRST-ARCHITECTURE.md): offload service work, benchmark verified end-to-end decisions before deadlines; compare reactive and adaptive lookahead. No removal of necessary reasoning or safeguards. Proposed.
