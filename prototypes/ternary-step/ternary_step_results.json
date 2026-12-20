@@ -1,0 +1,69 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "train": 1347,
+  "test": 450,
+  "architecture": [
+    64,
+    256,
+    128,
+    10
+  ],
+  "accuracy": {
+    "fp32": 0.98,
+    "ternary": 0.9711111111111111,
+    "ternary_skip": 0.9711111111111111
+  },
+  "latency_us_per_sample": {
+    "fp32": 3.7815479555522162,
+    "ternary": 2.3938168222230156,
+    "ternary_skip": 2.576984377780415
+  },
+  "fp_to_ternary": 1.5797148388490667,
+  "fp_to_skip": 1.4674314629758465,
+  "dense_to_skip": 0.928921743904725,
+  "zero_weight_fraction": [
+    0.406982421875,
+    0.403900146484375,
+    0.41328125
+  ],
+  "omitted_block_fraction": 0.0,
+  "max_c_vs_torch_ternary_logit_error": 0.005875587463378906,
+  "skip_bitwise_equal": true,
+  "weights_bytes_fp32": 201728,
+  "weights_bytes_int8": 50432,
+  "large_layer": [
+    {
+      "zero_block_fraction": 0,
+      "us": [
+        648.7690800031487,
+        155.76969999983703,
+        182.04208000042854
+      ],
+      "fp_to_ternary": 4.164924757535179,
+      "dense_to_skip": 0.8556796318712153,
+      "fp_to_skip": 3.5638412832990123
+    },
+    {
+      "zero_block_fraction": 0.5,
+      "us": [
+        653.2447400013552,
+        156.30950000286248,
+        135.7711599985123
+      ],
+      "fp_to_ternary": 4.179174906127858,
+      "dense_to_skip": 1.1512717428692163,
+      "fp_to_skip": 4.811365977933113
+    },
+    {
+      "zero_block_fraction": 0.75,
+      "us": [
+        655.1119599998856,
+        152.8225999982169,
+        66.25224000345042
+      ],
+      "fp_to_ternary": 4.286747902519191,
+      "dense_to_skip": 2.306678234430381,
+      "fp_to_skip": 9.888148083231107
+    }
+  ]
+}
