@@ -62,6 +62,7 @@ Roles are hypotheses, not proven optima. RWKV is no longer a mandatory central l
 | 009 | [Reasoning–Generation Decoupling](research/009-reasoning-generation-decoupling.en.md) | Delegate verbalization of completed reasoning to a small model. | Engineering hypothesis |
 | 010 | [Fundamental intellectual operations](research/010-fundamental-intellectual-operations.en.md) | Minimum sufficient compute per operation; classification and validation plan. | Engineering hypothesis |
 | 011 | [Ternary weights and step control](research/011-ternary-step-neural-network.md) | C11/AVX2, MLP and structured zero-block skipping | Experiment |
+| 012 | [Hybrid ternary autotuning](research/012-hybrid-ternary-autotuning.md) | Automatic format and kernel selection, CUDA-ready | CPU experiment |
 
 ### Topics covered in research 001
 
@@ -149,6 +150,7 @@ December 14, 2026 — the initial concept from research 001 was revised: researc
 | 009 | [Разделение рассуждения и генерации](research/009-reasoning-generation-decoupling.md) | Делегирование формулировки готового решения малой модели. | Инженерная гипотеза |
 | 010 | [Фундаментальные операции интеллекта](research/010-fundamental-intellectual-operations.md) | Минимальная достаточная мощность для каждой операции, классификация и план проверки. | Инженерная гипотеза |
 | 011 | [Троичные веса и управление шагом](research/011-ternary-step-neural-network.md) | C11/AVX2, MLP, структурный пропуск блоков | Эксперимент |
+| 012 | [Гибридный автотюнер](research/012-hybrid-ternary-autotuning.md) | Выбор FP32/INT8/packed2 по слоям и размеру, CUDA-стенд | Эксперимент CPU |
 
 #### Направления, рассмотренные в исследовании 001
 
